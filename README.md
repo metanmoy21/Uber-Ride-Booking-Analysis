@@ -49,7 +49,6 @@ Key activities included:
 - Handling inconsistent and incorrect values.
 - Preparing a cleaned dataset for SQL analysis.
 
-**Output:** Cleaned CSV dataset.
 
 ### 3. SQL Data Analysis
 Imported the cleaned dataset into MySQL and performed SQL queries to extract meaningful business insights.
@@ -91,33 +90,10 @@ The Power BI dashboard provides a consolidated view of Uber ride-booking perform
 - Revenue and payment analysis.
 - Time-based booking trends.
 
-> Add your Power BI dashboard screenshots here.
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 9 50 29 PM (1)" src="https://github.com/user-attachments/assets/05b88bef-7e8a-45ed-be8f-1fe0ed409f64" />
 
-## 📁 Repository Structure
 
-```text
-Uber-Ride-Booking-Analysis-NCR/
-│
-├── Dataset/
-│   ├── uber_ride_bookings.csv
-│   └── cleaned_uber_data.csv
-│
-├── Python/
-│   └── data_cleaning.ipynb
-│
-├── SQL/
-│   └── uber_analysis.sql
-│
-├── PowerBI/
-│   └── uber_dashboard.pbix
-│
-├── Dashboard_Screenshots/
-│   └── dashboard.png
-│
-└── README.md
-```
 
-*Note: Update the file and folder names according to your actual repository structure.*
 
 ## 💡 Key Insights
 
@@ -146,7 +122,8 @@ Examples of insights to document:
 
 ## 👨‍💻 Author
 
-**Rohan Dutta**
+**Tanmoy Das<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 9 50 29 PM (1)" src="https://github.com/user-attachments/assets/c4f7a245-729e-4d51-a10f-a074ce8079cd" />
+**
 
 Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
